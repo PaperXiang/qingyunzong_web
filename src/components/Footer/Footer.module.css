@@ -1,0 +1,119 @@
+.footer {
+  border-top: 1px solid var(--border-light);
+  background: rgba(0, 0, 0, 0.4);
+  padding: 80px 24px 40px;
+  margin-top: 100px;
+  position: relative;
+  z-index: 10;
+  backdrop-filter: blur(10px);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: 64px;
+  margin-bottom: 64px;
+}
+
+.brandInfo {
+  max-width: 320px;
+}
+
+.logoGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.logoPlaceholder {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, var(--brand-blue), var(--brand-purple));
+  border-radius: 8px;
+  box-shadow: 0 0 10px var(--glow-purple);
+}
+
+.brandName {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 1px;
+}
+
+.desc {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.linksGrid {
+  display: flex;
+  gap: 80px;
+}
+
+.linkGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.linkGroup h4 {
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.linkGroup a {
+  color: var(--text-secondary);
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.linkGroup a:hover {
+  color: var(--brand-cyan);
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.socials {
+  display: flex;
+  gap: 24px;
+}
+
+.socials a {
+  color: var(--text-secondary);
+  transition: color 0.2s;
+}
+
+.socials a:hover {
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .top {
+    flex-direction: column;
+  }
+  .bottom {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+  .linksGrid {
+    gap: 40px;
+  }
+}
